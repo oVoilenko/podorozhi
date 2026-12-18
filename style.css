@@ -1,0 +1,361 @@
+body {
+    margin: 0;
+    padding: 0 0 70px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Меню */
+.head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.logo {
+    display: block;
+    width: 50px;
+}
+
+.menu-links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu-item {
+    display: inline;
+    margin: 0 15px;
+}
+
+.menu-item-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-item-link:hover,
+.menu-item-link:focus-visible {
+    color: #ff6f61;
+}
+
+/* Головна */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #45627b url("img/heroback.jpg") no-repeat center center / cover;
+    height: 100vh;
+    color: white;
+}
+
+.hero-info {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 10px;
+    width: 720px;
+    max-width: calc(100% - 120px);
+}
+
+.hero-title {
+    font-size: 64px;
+    margin: 0;
+}
+
+.hero-text {
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.intro,
+.destinations,
+.contact {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 20px;
+}
+
+.intro-title,
+.destinations-title,
+.contact-title {
+    font-size: 40px;
+    color: #333;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.card {
+    display: flex;
+    margin: 20px 0;
+    padding: 20px;
+    width: 900px;
+    max-width: calc(100% - 40px);
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.card-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    margin-right: 20px;
+    object-fit: cover;
+}
+
+.card-content {
+    text-align: left;
+}
+
+.card-title {
+    margin-top: 0;
+    color: #0073e6;
+}
+
+.card-list {
+    padding: 0;
+    list-style: none;
+    margin-bottom: 0;
+}
+
+.card-list-item {
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+/* Напрямки */
+.destinations-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1680px;
+}
+
+.destination {
+    margin: 15px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    width: 30%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.destination:hover {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.destination-img {
+    width: 100%;
+    aspect-ratio: 443 / 337;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.destination-title {
+    font-size: 24px;
+    color: #0073e6;
+    margin: 20px 0 12px;
+}
+
+.destination-text {
+    font-size: 18px;
+    line-height: 1.4;
+    color: #555;
+    margin: 0 0 16px;
+}
+
+/* Контакти */
+.form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: calc(100% - 60px);
+    max-width: 600px;
+}
+
+.form-label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+
+.form-input,
+.form-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font: 16px Arial, sans-serif;
+}
+
+.form-textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ff6f61;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.form-button:hover,
+.form-button:focus-visible {
+    background-color: #e55a50;
+}
+
+.footer {
+    padding: 10px 0;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Невеликі екрани */
+@media (max-width: 900px) {
+    .hero-title {
+        font-size: clamp(32px, 7vw, 56px);
+    }
+
+    .destination {
+        width: calc(50% - 70px);
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        padding-bottom: 54px;
+    }
+
+    .head {
+        padding: 12px 8px;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .logo {
+        width: 40px;
+    }
+
+    .menu-links {
+        display: flex;
+        gap: 14px;
+    }
+
+    .menu-item {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        height: calc(100svh - 116px);
+        min-height: 370px;
+    }
+
+    .hero-info {
+        padding: 28px 16px;
+        max-width: calc(100% - 64px);
+    }
+
+    .hero-text {
+        font-size: 18px;
+        margin: 16px 0 0;
+        line-height: 1.4;
+    }
+
+    .intro,
+    .destinations,
+    .contact {
+        padding: 24px 16px;
+    }
+
+    .intro-title,
+    .destinations-title,
+    .contact-title {
+        font-size: 30px;
+        margin: 12px 0 20px;
+    }
+
+    .destination,
+    .card {
+        padding: 16px;
+        margin: 12px 0;
+        width: calc(100% - 32px);
+        max-width: none;
+    }
+
+    .card {
+        flex-direction: column;
+    }
+
+    .card-img {
+        margin: 0 0 16px;
+    }
+
+    .card-list-item,
+    .destination-text {
+        font-size: 16px;
+    }
+
+    .form {
+        padding: 20px;
+        width: calc(100% - 40px);
+    }
+
+    .footer-info {
+        font-size: 14px;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 355px) {
+    .head {
+        justify-content: center;
+    }
+}
+
+@media (max-height: 560px) {
+    .hero {
+        min-height: 360px;
+    }
+
+    .hero-title {
+        font-size: 34px;
+    }
+
+    .footer-info {
+        margin: 6px 0;
+    }
+}
+
+/*
+    Відеоурок Task Informatics
+    https://www.youtube.com/watch?v=FRQVIyU6Bzs
+
+    Логотип, фото Парижа та бунгало з додатка до підручника І. Тріщук та О. Лазарця
+    https://edodatok.com/upload/iblock/477/468y7oicjope5ar2dnv8hd0nkpzgdn2l/Pro_kt-2.pdf
+
+    Фон з озером відтворено за зразком за допомогою генерації зображення.
+    Токіо — https://images.unsplash.com/photo-1540959733332-eab4deabeeaf
+    Маямі — https://camilapaivarealestate.com/
+    Кіото — Sorasak, https://unsplash.com/photos/_UIN-pFfJ7c
+    Туристи — https://nextstopbelgium.com/things-to-do-in-brussels/
+    Сервіс — https://www.wtgroupaec.com/industries/hospitality
+*/
